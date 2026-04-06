@@ -1,0 +1,164 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI-based GPU Optimization SaaS Platform">
+    <title>GPUOptimize - Next-Gen GPU Performance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="animated-bg"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" style="text-decoration: none; color: inherit;">
+            <div class="logo">
+            <img src="logo.svg" alt="GPUOptimize logo" class="logo-img">
+            <span>GPU<span class="highlight">Optimize</span></span>
+        </div>
+        </a>
+        
+        <div class="nav-links">
+            <a href="#" class="active" style="color: white;">Fleet Overview</a>
+            <a href="#">Access Management</a>
+            <a href="#">System Logs</a>
+        </div>
+        <div class="nav-actions">
+            <a href="login.html" class="btn btn-ghost">Admin Logout</a>
+        </div>
+
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="admin-preview section-padding">
+        <div class="section-header">
+            <h2>Admin Access Portal</h2>
+            <p>Securely manage Website Access, user roles, and active compute nodes.</p>
+        </div>
+        <div class="admin-table-container glass">
+            <div class="table-actions">
+                <input type="text" placeholder="Search users..." class="input-search">
+                <button class="btn btn-ghost btn-small">Filter</button>
+            </div>
+            <table class="user-table">
+                <thead>
+                    <tr>
+                        <th>User / Team</th>
+                        <th>Active Nodes</th>
+                        <th>Current Mode</th>
+                        <th>Subscription Tier</th>
+                        <th>Website Access</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="user-cell">
+                                <div class="avatar">DA</div>
+                                <span>Data Science Team Alpha</span>
+                            </div>
+                        </td>
+                        <td>4x RTX 4090</td>
+                        <td><span class="status-badge high">High</span></td>
+                        <td>Enterprise</td>
+                        <td><button class="btn btn-small" style="background: rgba(0,255,136,0.1); color: var(--accent-green); border: 1px solid var(--accent-green);">Granted</button></td>
+                        <td><button class="btn btn-link">Manage</button></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="user-cell">
+                                <div class="avatar">ML</div>
+                                <span>ML Ops Sandbox</span>
+                            </div>
+                        </td>
+                        <td>1x A100</td>
+                        <td><span class="status-badge med">Medium</span></td>
+                        <td>Pro</td>
+                        <td><button class="btn btn-small" style="background: rgba(0,255,136,0.1); color: var(--accent-green); border: 1px solid var(--accent-green);">Granted</button></td>
+                        <td><button class="btn btn-link">Manage</button></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="user-cell">
+                                <div class="avatar">JD</div>
+                                <span>John Doe (Personal)</span>
+                            </div>
+                        </td>
+                        <td>1x RTX 3080</td>
+                        <td><span class="status-badge low">Low</span></td>
+                        <td>Basic</td>
+                        <td><button class="btn btn-small" style="background: rgba(255,51,102,0.1); color: var(--accent-red); border: 1px solid var(--accent-red);">Revoked (Locked)</button></td>
+                        <td><button class="btn btn-link">Manage</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Live Dashboard Preview Section -->
+
+    <!-- Features Section -->
+
+    <!-- Analytics Section -->
+
+    <!-- Admin Panel Preview -->
+
+    <!-- Pricing Section -->
+
+    <!-- Footer -->
+    <footer class="footer glass-dark">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" style="text-decoration: none; color: inherit;">
+            <div class="logo">
+                    <img src="logo.svg" alt="GPUOptimize logo" class="logo-img small">
+                    <span>GPU<span class="highlight">Optimize</span></span>
+                </div>
+        </a>
+                <p>Unleash the full potential of your compute hardware with AI-driven optimization.</p>
+                <div class="social-icons">
+                    <a href="#" class="social">ð•</a>
+                    <a href="#" class="social">In</a>
+                    <a href="#" class="social">Gh</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Product</h4>
+                <a href="#">Features</a>
+                <a href="#">Pricing</a>
+                <a href="#">Changelog</a>
+                <a href="#">Docs</a>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Blog</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Security</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 GPUOptimize Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    
+        </div>
+    </div>
+
+    <!-- Chart.js for graphs -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

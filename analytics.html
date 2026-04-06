@@ -1,0 +1,145 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI-based GPU Optimization SaaS Platform">
+    <title>GPUOptimize - Next-Gen GPU Performance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="animated-bg"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" style="text-decoration: none; color: inherit;">
+            <div class="logo">
+            <img src="logo.svg" alt="GPUOptimize logo" class="logo-img">
+            <span>GPU<span class="highlight">Optimize</span></span>
+        </div>
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="features.html">Features</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="analytics.html">Analytics</a>
+            <a href="pricing.html">Pricing</a>
+            </div>
+        <div class="nav-actions">
+            <a href="login.html" class="btn btn-ghost">Login</a>
+            <a href="signup.html" class="btn btn-primary">Get Started</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="analytics" class="analytics section-padding">
+         <div class="section-header">
+            <h2>Deep Usage Insights</h2>
+            <p>Understand your hardware over daily and weekly trends.</p>
+        </div>
+        <div class="analytics-grid">
+            <div class="analytics-chart-card glass">
+                <div class="chart-header">
+                    <h3>Today's GPU Usage (Hourly Avg)</h3>
+                    <span class="dropdown-minimal">Auto-refresh</span>
+                </div>
+                <div class="analytics-chart-container">
+                    <canvas id="powerChart"></canvas>
+                </div>
+                <p id="analyticsStatus" class="chart-note">Loading today's data...</p>
+            </div>
+            
+            <div class="insights-panel glass">
+                <h3>Optimization Suggestions</h3>
+                <ul class="suggestion-list">
+                    <li>
+                        <div class="suggestion-icon positive"></div>
+                        <div class="suggestion-text">
+                            <strong>Reduce Idle Power</strong>
+                            <span>Your GPU stays at 40W when idle. Switch to Low Mode manually.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="suggestion-icon warning"></div>
+                        <div class="suggestion-text">
+                            <strong>Thermal Throttling Detected</strong>
+                            <span>High temps during model training on Tuesday. Increase fan curve.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="suggestion-icon positive"></div>
+                        <div class="suggestion-text">
+                            <strong>Cloud Sync Status</strong>
+                            <span>All your hardware profiles are backed up and synced.</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Dashboard Preview Section -->
+
+    <!-- Features Section -->
+
+    <!-- Analytics Section -->
+
+    <!-- Admin Panel Preview -->
+
+    <!-- Pricing Section -->
+
+    <!-- Footer -->
+    <footer class="footer glass-dark">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" style="text-decoration: none; color: inherit;">
+            <div class="logo">
+                    <img src="logo.svg" alt="GPUOptimize logo" class="logo-img small">
+                    <span>GPU<span class="highlight">Optimize</span></span>
+                </div>
+        </a>
+                <p>Unleash the full potential of your compute hardware with AI-driven optimization.</p>
+                <div class="social-icons">
+                    <a href="#" class="social">ð•</a>
+                    <a href="#" class="social">In</a>
+                    <a href="#" class="social">Gh</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Product</h4>
+                <a href="#">Features</a>
+                <a href="#">Pricing</a>
+                <a href="#">Changelog</a>
+                <a href="#">Docs</a>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Blog</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Security</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 GPUOptimize Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    
+        </div>
+    </div>
+
+    <!-- Chart.js for graphs -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="GPUOptimize logo">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="50%" stop-color="#2d5bff"/>
+      <stop offset="100%" stop-color="#8f00ff"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="10" y="10" width="100" height="100" rx="18" fill="url(#grad)" filter="url(#glow)"/>
+  <path d="M68 22 42 68h16l-6 30 34-52H68l6-24z" fill="#0a0a0f" opacity="0.9"/>
+  <path d="M64 30 48 60h14l-5 26 26-40H64l5-16z" fill="#e5f9ff" opacity="0.9"/>
+</svg>

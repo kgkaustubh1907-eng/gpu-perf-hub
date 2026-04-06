@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+*.log
+
+# Local run artifacts
+*.out
+*.err
+data/*.jsonl
+
+# OS
+.DS_Store
+Thumbs.db
